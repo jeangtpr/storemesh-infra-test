@@ -17,9 +17,7 @@ Containerized multi-tier web application environment built for the **Digital Sto
 
 ![Web Application System Architecture](docs/architecture.png)
 
-Editable draw.io diagram sources are included in [`docs/`](docs/):
-- [`docs/architecture-minimal.drawio`](docs/architecture-minimal.drawio) — Minimal overview diagram (Calm palette, exported as [`docs/architecture.png`](docs/architecture.png))
-- [`docs/architecture.drawio`](docs/architecture.drawio) — C4 Container diagram
+Editable draw.io source: [`docs/architecture.drawio`](docs/architecture.drawio) (exported as [`docs/architecture.png`](docs/architecture.png)).
 
 ### Request & Data Flow
 1. **① Entry (`Client → Nginx`):** All public traffic enters the Docker host through a single exposed port (`${NGINX_PORT:-80}` mapped to container port `80`; commented TLS `:443` reference block is provided in `nginx/nginx.conf`).
@@ -75,8 +73,7 @@ Editable draw.io diagram sources are included in [`docs/`](docs/):
 │   └── nginx.conf                  # Reverse proxy routing, static/media serving, security headers
 └── docs/
     ├── architecture.png            # Exported PNG (2x, solid white background)
-    ├── architecture-minimal.drawio # Minimal architecture diagram (Calm theme)
-    └── architecture.drawio         # C4 Container diagram
+    └── architecture.drawio         # Editable draw.io source diagram
 ```
 
 ---
@@ -163,4 +160,4 @@ docker compose down -v
 
 ## Note on Diagram Sources
 
-[`docs/architecture.png`](docs/architecture.png) is exported from [`docs/architecture-minimal.drawio`](docs/architecture-minimal.drawio) at 2x resolution on a solid white background for clear rendering in both GitHub Light and Dark Mode. Both `.drawio` source files can be opened and edited directly in [diagrams.net](https://app.diagrams.net/) or the draw.io desktop app.
+[`docs/architecture.png`](docs/architecture.png) is exported from [`docs/architecture.drawio`](docs/architecture.drawio) at 2x resolution on a solid white background for clear rendering in both GitHub Light and Dark Mode. The `.drawio` source file can be opened and edited directly in [diagrams.net](https://app.diagrams.net/) or the draw.io desktop app.
