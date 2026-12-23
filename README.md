@@ -87,18 +87,24 @@ Editable draw.io diagram sources are included in [`docs/`](docs/):
 - Docker Engine 24+ (or Docker Desktop / OrbStack)
 - Docker Compose v2.24+
 
-### 1. Configure Environment Variables
+### 1. Clone the Repository
+```bash
+git clone https://github.com/jeangtpr/storemesh-infra-test.git
+cd storemesh-infra-test
+```
+
+### 2. Configure Environment Variables
 ```bash
 cp .env.example .env
 ```
 Edit `.env` to set strong values for `POSTGRES_PASSWORD` and `DJANGO_SECRET_KEY` (and adjust `NGINX_PORT` if port `80` is already in use on your machine).
 
-### 2. Build and Start the Stack
+### 3. Build and Start the Stack
 ```bash
 docker compose up --build -d
 ```
 
-### 3. Verify All Services
+### 4. Verify All Services
 ```bash
 docker compose ps
 ```
