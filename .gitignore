@@ -1,0 +1,17 @@
+# Environment variables and secrets
+.env
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+venv/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# OS / Logs
+.DS_Store
+*.log
